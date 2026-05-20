@@ -1,0 +1,59 @@
+[
+  {
+    "messageType": "Master Data CL",
+    "sourceAccountId": "SAMPLE000",
+    "email": "SAMPLE000@starter-test.com",
+    "buyerEmail": "buyer-SAMPLE000-237541@poc-test.com",
+    "firstName": "WESTERN",
+    "lastName": "PARTNERS AHN",
+    "isCorporate": true,
+    "corporateName": "WESTERN PARTNERS AHN",
+    "tradeName": "WESTERN PARTNERS AHN",
+    "corporateDocument": "SAMPLE000",
+    "document": "SAMPLE000",
+    "documentType": "accountNumber",
+    "approved": true,
+    "businessPhone": "5556896417",
+    "isNewsletterOptIn": false,
+    "createDate": "2026-05-20",
+    "departments": [],
+    "restrictions": {
+      "vtex.payments": {
+        "paymentSystemIds": []
+      }
+    }
+  },
+  {
+    "messageType": "address",
+    "addresses": [
+      {
+        "addressSequence": 1,
+        "masterDataAD": {
+          "addressType": "commercial",
+          "addressName": "Billing - Accounts Payable",
+          "addressLabel": "Billing - Accounts Payable",
+          "addressRole": "billing",
+          "recipientRole": "Accounts Payable",
+          "isValidated": "true",
+          "addressOverriden": "false",
+          "accountNumber": 0,
+          "addressSequence": 1,
+          "receiverName": "Jamie Davis (Accounts Payable)",
+          "street": "6388 CORPORATE DR",
+          "complement": "",
+          "city": "BOSTON",
+          "state": "MA",
+          "postalCode": "02108",
+          "neighborhood": "",
+          "country": "USA",
+          "geoCode": 0,
+          "poBox": "false",
+          "dunsNumber": 0,
+          "isActive": "true",
+          "rdi": "Commercial",
+          "createDate": "2026-05-20"
+        }
+      }
+    ]
+  }
+]

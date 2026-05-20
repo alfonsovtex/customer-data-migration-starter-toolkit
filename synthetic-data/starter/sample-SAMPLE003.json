@@ -1,0 +1,177 @@
+[
+  {
+    "messageType": "Master Data CL",
+    "sourceAccountId": "SAMPLE003",
+    "email": "SAMPLE003@starter-test.com",
+    "buyerEmail": "buyer-SAMPLE003-237541@poc-test.com",
+    "firstName": "NEXUS",
+    "lastName": "TECHNOLOGIES YCB",
+    "isCorporate": true,
+    "corporateName": "NEXUS TECHNOLOGIES YCB",
+    "tradeName": "NEXUS TECHNOLOGIES YCB",
+    "corporateDocument": "SAMPLE003",
+    "document": "SAMPLE003",
+    "documentType": "accountNumber",
+    "approved": true,
+    "businessPhone": "5557395626",
+    "isNewsletterOptIn": false,
+    "createDate": "2026-05-20",
+    "departments": [
+      "Facilities",
+      "Logistics",
+      "R&D",
+      "IT",
+      "Procurement"
+    ],
+    "restrictions": {
+      "vtex.payments": {
+        "paymentSystemIds": []
+      }
+    }
+  },
+  {
+    "messageType": "address",
+    "addresses": [
+      {
+        "addressSequence": 1,
+        "masterDataAD": {
+          "addressType": "commercial",
+          "addressName": "Billing - Billing Office",
+          "addressLabel": "Billing - Billing Office",
+          "addressRole": "billing",
+          "recipientRole": "Billing Office",
+          "isValidated": "true",
+          "addressOverriden": "false",
+          "accountNumber": 3,
+          "addressSequence": 1,
+          "receiverName": "Taylor Anderson (Billing Office)",
+          "street": "9150 OAK AVE",
+          "complement": "",
+          "city": "AUSTIN",
+          "state": "TX",
+          "postalCode": "73301",
+          "neighborhood": "",
+          "country": "USA",
+          "geoCode": 0,
+          "poBox": "false",
+          "dunsNumber": 0,
+          "isActive": "true",
+          "rdi": "Commercial",
+          "createDate": "2026-05-20"
+        }
+      },
+      {
+        "addressSequence": 2,
+        "masterDataAD": {
+          "addressType": "commercial",
+          "addressName": "Shipping 1 - Shipping & Receiving",
+          "addressLabel": "Shipping 1 - Shipping & Receiving",
+          "addressRole": "shipping",
+          "recipientRole": "Shipping & Receiving",
+          "isValidated": "true",
+          "addressOverriden": "false",
+          "accountNumber": 3,
+          "addressSequence": 2,
+          "receiverName": "Drew Clarke (Shipping & Receiving)",
+          "street": "6553 CORPORATE DR",
+          "complement": "",
+          "city": "HOUSTON",
+          "state": "TX",
+          "postalCode": "77001",
+          "neighborhood": "",
+          "country": "USA",
+          "geoCode": 0,
+          "poBox": "false",
+          "dunsNumber": 0,
+          "isActive": "true",
+          "rdi": "Commercial",
+          "createDate": "2026-05-20"
+        }
+      },
+      {
+        "addressSequence": 3,
+        "masterDataAD": {
+          "addressType": "commercial",
+          "addressName": "Shipping 2 - Mailroom",
+          "addressLabel": "Shipping 2 - Mailroom",
+          "addressRole": "shipping",
+          "recipientRole": "Mailroom",
+          "isValidated": "true",
+          "addressOverriden": "false",
+          "accountNumber": 3,
+          "addressSequence": 3,
+          "receiverName": "Morgan Smith (Mailroom)",
+          "street": "3925 INDUSTRIAL BLVD",
+          "complement": "",
+          "city": "SEATTLE",
+          "state": "WA",
+          "postalCode": "98101",
+          "neighborhood": "",
+          "country": "USA",
+          "geoCode": 0,
+          "poBox": "false",
+          "dunsNumber": 0,
+          "isActive": "true",
+          "rdi": "Commercial",
+          "createDate": "2026-05-20"
+        }
+      },
+      {
+        "addressSequence": 4,
+        "masterDataAD": {
+          "addressType": "commercial",
+          "addressName": "Shipping 3 - Stockroom",
+          "addressLabel": "Shipping 3 - Stockroom",
+          "addressRole": "shipping",
+          "recipientRole": "Stockroom",
+          "isValidated": "true",
+          "addressOverriden": "false",
+          "accountNumber": 3,
+          "addressSequence": 4,
+          "receiverName": "Taylor Hernandez (Stockroom)",
+          "street": "6031 PINE WAY",
+          "complement": "",
+          "city": "NEW YORK",
+          "state": "NY",
+          "postalCode": "10001",
+          "neighborhood": "",
+          "country": "USA",
+          "geoCode": 0,
+          "poBox": "false",
+          "dunsNumber": 0,
+          "isActive": "true",
+          "rdi": "Commercial",
+          "createDate": "2026-05-20"
+        }
+      },
+      {
+        "addressSequence": 5,
+        "masterDataAD": {
+          "addressType": "commercial",
+          "addressName": "Shipping 4 - Front Desk",
+          "addressLabel": "Shipping 4 - Front Desk",
+          "addressRole": "shipping",
+          "recipientRole": "Front Desk",
+          "isValidated": "true",
+          "addressOverriden": "false",
+          "accountNumber": 3,
+          "addressSequence": 5,
+          "receiverName": "Drew Singh (Front Desk)",
+          "street": "4249 COMMERCE ST",
+          "complement": "",
+          "city": "LOS ANGELES",
+          "state": "CA",
+          "postalCode": "90001",
+          "neighborhood": "",
+          "country": "USA",
+          "geoCode": 0,
+          "poBox": "false",
+          "dunsNumber": 0,
+          "isActive": "true",
+          "rdi": "Commercial",
+          "createDate": "2026-05-20"
+        }
+      }
+    ]
+  }
+]

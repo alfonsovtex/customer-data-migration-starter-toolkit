@@ -1,0 +1,118 @@
+[
+  {
+    "messageType": "Master Data CL",
+    "sourceAccountId": "SAMPLE001",
+    "email": "SAMPLE001@starter-test.com",
+    "buyerEmail": "buyer-SAMPLE001-237541@poc-test.com",
+    "firstName": "CATALYST",
+    "lastName": "DYNAMICS OGD",
+    "isCorporate": true,
+    "corporateName": "CATALYST DYNAMICS OGD",
+    "tradeName": "CATALYST DYNAMICS OGD",
+    "corporateDocument": "SAMPLE001",
+    "document": "SAMPLE001",
+    "documentType": "accountNumber",
+    "approved": true,
+    "businessPhone": "5558203850",
+    "isNewsletterOptIn": false,
+    "createDate": "2026-05-20",
+    "departments": [
+      "Operations",
+      "IT"
+    ],
+    "restrictions": {
+      "vtex.payments": {
+        "paymentSystemIds": []
+      }
+    }
+  },
+  {
+    "messageType": "address",
+    "addresses": [
+      {
+        "addressSequence": 1,
+        "masterDataAD": {
+          "addressType": "commercial",
+          "addressName": "Billing - Billing Office",
+          "addressLabel": "Billing - Billing Office",
+          "addressRole": "billing",
+          "recipientRole": "Billing Office",
+          "isValidated": "true",
+          "addressOverriden": "false",
+          "accountNumber": 1,
+          "addressSequence": 1,
+          "receiverName": "Jamie Davis (Billing Office)",
+          "street": "6229 COMMERCE ST",
+          "complement": "",
+          "city": "DENVER",
+          "state": "CO",
+          "postalCode": "80201",
+          "neighborhood": "",
+          "country": "USA",
+          "geoCode": 0,
+          "poBox": "false",
+          "dunsNumber": 0,
+          "isActive": "true",
+          "rdi": "Commercial",
+          "createDate": "2026-05-20"
+        }
+      },
+      {
+        "addressSequence": 2,
+        "masterDataAD": {
+          "addressType": "commercial",
+          "addressName": "Shipping 1 - Mailroom",
+          "addressLabel": "Shipping 1 - Mailroom",
+          "addressRole": "shipping",
+          "recipientRole": "Mailroom",
+          "isValidated": "true",
+          "addressOverriden": "false",
+          "accountNumber": 1,
+          "addressSequence": 2,
+          "receiverName": "Skylar Johnson (Mailroom)",
+          "street": "581 ELM ST",
+          "complement": "",
+          "city": "CHARLOTTE",
+          "state": "NC",
+          "postalCode": "28201",
+          "neighborhood": "",
+          "country": "USA",
+          "geoCode": 0,
+          "poBox": "false",
+          "dunsNumber": 0,
+          "isActive": "true",
+          "rdi": "Commercial",
+          "createDate": "2026-05-20"
+        }
+      },
+      {
+        "addressSequence": 3,
+        "masterDataAD": {
+          "addressType": "commercial",
+          "addressName": "Shipping 2 - Receiving Dock",
+          "addressLabel": "Shipping 2 - Receiving Dock",
+          "addressRole": "shipping",
+          "recipientRole": "Receiving Dock",
+          "isValidated": "true",
+          "addressOverriden": "false",
+          "accountNumber": 1,
+          "addressSequence": 3,
+          "receiverName": "Quinn Davis (Receiving Dock)",
+          "street": "4899 CEDAR LN",
+          "complement": "",
+          "city": "HOUSTON",
+          "state": "TX",
+          "postalCode": "77001",
+          "neighborhood": "",
+          "country": "USA",
+          "geoCode": 0,
+          "poBox": "false",
+          "dunsNumber": 0,
+          "isActive": "true",
+          "rdi": "Commercial",
+          "createDate": "2026-05-20"
+        }
+      }
+    ]
+  }
+]

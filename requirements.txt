@@ -1,0 +1,15 @@
+# VTEX Customer Data Migration Starter Toolkit -- Python dependencies
+#
+# Install with:  pip install -r requirements.txt
+# Tested on:     Python 3.10, 3.11, 3.12
+
+# Async HTTP client used by the migration engine (concurrent loads
+# with retries, rate limiting, and connection pooling).
+aiohttp>=3.9,<4.0
+
+# Standard library on Python 3.11+ has tomllib; we rely on json/asyncio
+# from stdlib so no other runtime dependency is needed.
+
+# Optional -- only used by scripts/update_api_specs.py for nicer diff
+# output. The script falls back gracefully if not installed.
+# deepdiff>=6.7

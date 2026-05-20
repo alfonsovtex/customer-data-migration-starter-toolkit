@@ -1,0 +1,126 @@
+{
+  "downloaded": "2026-05-20T00:21:35.851236Z",
+  "specs": {
+    "masterdata-api.json": {
+      "title": "Master Data API - v1",
+      "version": "1.0",
+      "endpoint_count": 17,
+      "schema_count": 16,
+      "sha256": "a90298d4afb1234668fe778eae13a2785e259ab71f622a79e7239d2614417ef0",
+      "size_bytes": 184801,
+      "endpoints": [
+        "/api/dataentities",
+        "/api/dataentities/AD/documents",
+        "/api/dataentities/AD/documents/{addressId}",
+        "/api/dataentities/CL/documents",
+        "/api/dataentities/CL/documents/{id}",
+        "/api/dataentities/{acronym}",
+        "/api/dataentities/{acronym}/documents",
+        "/api/dataentities/{acronym}/documents/{id}",
+        "/api/dataentities/{acronym}/documents/{id}/clusters",
+        "/api/dataentities/{acronym}/documents/{id}/score"
+      ],
+      "source_url": "https://raw.githubusercontent.com/vtex/openapi-schemas/master/VTEX%20-%20MasterData%20API%20-%20v10.2.json"
+    },
+    "organization-units-api.json": {
+      "title": "Organization Units API",
+      "version": "1.0",
+      "endpoint_count": 12,
+      "schema_count": 6,
+      "sha256": "6034ecee2eb5376499ab0eeafaab4032824a5a1cb1a016a4108ba361be48ef74",
+      "size_bytes": 120364,
+      "endpoints": [
+        "/api//vtexid/organization-units/{organizationUnitId}/users",
+        "/api/organization-units/v1",
+        "/api/organization-units/v1/roots",
+        "/api/organization-units/v1/scope/{scope}/value/{scopeValue}",
+        "/api/organization-units/v1/users/{userId}/scopes",
+        "/api/organization-units/v1/{organizationUnitId}",
+        "/api/organization-units/v1/{organizationUnitId}/children",
+        "/api/organization-units/v1/{organizationUnitId}/path",
+        "/api/organization-units/v1/{organizationUnitId}/scopes",
+        "/api/organization-units/v1/{organizationUnitId}/scopes/{scope}"
+      ],
+      "source_url": "https://raw.githubusercontent.com/vtex/openapi-schemas/master/VTEX%20-%20Organization%20Units%20API.json"
+    },
+    "vtexid-api.json": {
+      "title": "VTEX ID",
+      "version": "1.0",
+      "endpoint_count": 14,
+      "schema_count": 2,
+      "sha256": "835d9ed08916dfce7d14c300eccf83d0488ea17fbdc9537616522662261b1a3c",
+      "size_bytes": 97485,
+      "endpoints": [
+        "/api/authenticator/storefront/users",
+        "/api/vtexid/apikey/{apiKey}/apitoken/finish-renewal",
+        "/api/vtexid/apikey/{apiKey}/apitoken/renew",
+        "/api/vtexid/apptoken/login",
+        "/api/vtexid/audience/webstore/provider/oauth/exchange",
+        "/api/vtexid/credential/validate",
+        "/api/vtexid/password/expire",
+        "/api/vtexid/pub/authentication/accesskey/send",
+        "/api/vtexid/pub/authentication/accesskey/validate",
+        "/api/vtexid/pub/authentication/start"
+      ],
+      "source_url": "https://raw.githubusercontent.com/vtex/openapi-schemas/master/VTEX%20-%20VTEX%20ID%20API.json"
+    },
+    "logistics-api.json": {
+      "title": "Logistics API",
+      "version": "1.0",
+      "endpoint_count": 46,
+      "schema_count": 4,
+      "sha256": "ffa1c010556331b6356037a4957b2cfb4d50c2a1940096cd4a8130e6b32364fc",
+      "size_bytes": 790585,
+      "endpoints": [
+        "/api/logistics-capacity/resources/carrier@{capacityType}@{shippingPolicyId}/time-frames",
+        "/api/logistics-capacity/resources/carrier@{capacityType}@{shippingPolicyId}/time-frames/{windowDay}F{windowStartTime}T{windowEndTime}",
+        "/api/logistics/pvt/configuration/carriers/{carrierId}/adddayofweekblocked",
+        "/api/logistics/pvt/configuration/carriers/{carrierId}/getdayofweekblocked",
+        "/api/logistics/pvt/configuration/carriers/{carrierId}/removedayofweekblocked",
+        "/api/logistics/pvt/configuration/docks",
+        "/api/logistics/pvt/configuration/docks/{dockId}",
+        "/api/logistics/pvt/configuration/docks/{dockId}/activation",
+        "/api/logistics/pvt/configuration/docks/{dockId}/deactivation",
+        "/api/logistics/pvt/configuration/freights/{carrierId}/values/update"
+      ],
+      "source_url": "https://raw.githubusercontent.com/vtex/openapi-schemas/master/VTEX%20-%20Logistics%20API.json"
+    },
+    "catalog-api.json": {
+      "title": "Catalog API",
+      "version": "1.0",
+      "endpoint_count": 133,
+      "schema_count": 39,
+      "sha256": "8ce9d0a41dd9abd9c74ad0c2a1ee15207d43a4a85027c7c41042bc8c2e647d96",
+      "size_bytes": 1422824,
+      "endpoints": [
+        "/api/addon/pvt/giftlist/get/{listId}",
+        "/api/addon/pvt/review/GetProductRate/{productId}",
+        "/api/catalog/pvt/attachment",
+        "/api/catalog/pvt/attachment/{attachmentId}/language",
+        "/api/catalog/pvt/attachment/{attachmentid}",
+        "/api/catalog/pvt/attachments",
+        "/api/catalog/pvt/brand",
+        "/api/catalog/pvt/brand/{brandId}",
+        "/api/catalog/pvt/brand/{brandId}/language",
+        "/api/catalog/pvt/category"
+      ],
+      "source_url": "https://raw.githubusercontent.com/vtex/openapi-schemas/master/VTEX%20-%20Catalog%20API.json"
+    },
+    "buying-policies-api.json": {
+      "title": "Buying Policies API",
+      "version": "1.0",
+      "endpoint_count": 5,
+      "schema_count": 6,
+      "sha256": "ebed343eae7c92401eda2fb4ce307d7274e11dc7c4fa24ea6ec741db9ead84a4",
+      "size_bytes": 186636,
+      "endpoints": [
+        "/commercial-authorizations/{orderAuthId}/callback",
+        "/{accountName}/authorization-dimensions",
+        "/{accountName}/authorization-dimensions/{dimensionId}",
+        "/{accountName}/authorization-dimensions/{dimensionId}/rules",
+        "/{accountName}/authorization-dimensions/{dimensionId}/rules/{ruleId}"
+      ],
+      "source_url": "https://raw.githubusercontent.com/vtex/openapi-schemas/master/VTEX%20-%20Buying%20Policies%20API.json"
+    }
+  }
+}
